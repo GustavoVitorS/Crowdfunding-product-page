@@ -1,18 +1,58 @@
-# Crowdfunding-product-page-BR reponsive challange 
-## Welcome! 👋
-## Another Frontend Mentor challenge completed, and translated into Brazilian Portugues.🔥
-## you can download and make the change you want to make the layout closer to the challenge.✔️
-![image](https://user-images.githubusercontent.com/94203956/191096072-21c0a2bc-ee46-43be-87d5-fb95ecd95971.png)
-![image](https://user-images.githubusercontent.com/94203956/191096784-d8977ab3-0822-4df8-b9eb-b8f62d91063a.png)
-![image](https://user-images.githubusercontent.com/94203956/191096161-14ea0f96-3599-407d-86ad-d3c0925ea165.png)
-![image](https://user-images.githubusercontent.com/94203956/191096259-a8e137fc-fc2d-4f65-b98a-e6037dfd6501.png)
-![image](https://user-images.githubusercontent.com/94203956/191096420-b4771aeb-40f6-4bc8-9cfa-d674dcf4b6b8.png)
-![image](https://user-images.githubusercontent.com/94203956/191096512-bb4af417-97f4-49d6-91bc-36bfcbcef132.png)📱 
+<h1 align="center">Crowdfunding Product Page — PT-BR</h1>
 
-![image](https://user-images.githubusercontent.com/94203956/191097106-0db68933-7342-4749-b066-359483c8a551.png)
-![image](https://user-images.githubusercontent.com/94203956/191097157-e8193efd-6054-4083-ad33-2c693d880a8b.png)
-![image](https://user-images.githubusercontent.com/94203956/191097221-9302e569-ea27-4b1d-951f-f4ec80ed2624.png)🖥️
+<p align="center"><strong>A crowdfunding page with reward tiers and a simulated pledge flow.</strong></p>
 
-## ⚠️ Note: The words "crowdfund","crowdfunding" and "Mastercraft" were not translated because it would be strange
-## for more challenges go to https://www.frontendmentor.io/home
-## And soon there will be more challenges completed in Brazilian Portuguese 💪
+<p align="center">
+  <a href="https://gustavovitors.github.io/Crowdfunding-product-page/">Live Demo</a> ·
+  <a href="https://github.com/GustavoVitorS/Crowdfunding-product-page">Source Code</a> ·
+  <a href="https://www.frontendmentor.io/challenges/crowdfunding-product-page-7uvcZe7ZR">Frontend Mentor Challenge</a>
+</p>
+
+[![Crowdfunding Product Page in Brazilian Portuguese on desktop and mobile](docs/crowdfunding-product-page-showcase.png)](https://gustavovitors.github.io/Crowdfunding-product-page/)
+
+## Overview
+
+The Mastercraft campaign presents a bamboo monitor stand, a funding goal and a set of backer rewards. Pledges update the displayed campaign figures in the browser.
+
+## Features
+
+- Open the backing dialog, choose a reward and inspect the pledge field.
+- Try a qualifying amount and review the confirmation and campaign totals. No payment is collected.
+
+## Built With
+
+**HTML** · **CSS** · **SCSS** · **JavaScript**
+
+## Live Demo
+
+[Open the live project](https://gustavovitors.github.io/Crowdfunding-product-page/) · [View the source on GitHub](https://github.com/GustavoVitorS/Crowdfunding-product-page)
+
+## Project Structure
+
+| Path | Purpose |
+| --- | --- |
+| `index.html` | Page markup in Brazilian Portuguese |
+| `css/style.css` | Stylesheet loaded by the page |
+| `scss/style.scss` | Sass entry point |
+| `js/main.js` | Page interactions |
+| `images/` | Visual assets |
+| `assets/` | Visual assets |
+| `docs/crowdfunding-product-page-showcase.png` | Desktop and mobile showcase |
+
+## Run Locally
+
+```bash
+git clone https://github.com/GustavoVitorS/Crowdfunding-product-page.git
+cd Crowdfunding-product-page
+```
+
+Open `index.html` in a browser. The stylesheet is already compiled.
+
+To change the styling, edit `scss/style.scss` or its imports and compile the result to `css/style.css` with Sass.
+
+## Credits
+
+- Original design and challenge by [Frontend Mentor](https://www.frontendmentor.io/challenges/crowdfunding-product-page-7uvcZe7ZR).
+- Implementation and Brazilian Portuguese adaptation by [Gustavo Vitor de Souza](https://github.com/GustavoVitorS).
+
+[Explore the full PT-BR collection](https://github.com/GustavoVitorS/Frontend-mentor-challenges_PT-BR#challenge-19)
